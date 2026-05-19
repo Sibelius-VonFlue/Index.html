@@ -1,0 +1,154 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f6f6f6;
+    color: #000000;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    
+    
+}
+
+header {
+    background-color: #111;
+    color: rgb(255, 255, 255);
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    color: rgb(251, 248, 248);
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: rgb(255, 0, 0);
+}
+
+main {
+    padding: 30px;
+}
+
+.hero {
+    text-align: center;
+    color: aliceblue;
+}
+
+.hero img {
+    width: 80%;
+    max-width: 700px;
+    border-radius: 10px;
+    margin-top: 20px;
+    
+}
+
+.card {
+    background-color: rgb(246, 245, 248);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(15, 3, 248, 0.1);
+}
+
+.gallery {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.gallery img {
+    width: 300px;
+    height: 300px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(255, 3, 217, 0.2);
+}
+
+footer {
+    background-color: #111;
+    color: rgb(246, 242, 242);
+    text-align: center;
+    padding: 15px;
+    margin-top: auto;
+}
+.gallery-grid{
+ 
+  display: flex;
+ 
+  flex-wrap: wrap;
+ 
+  gap: 25px;
+ 
+  margin-top: 50px;
+ 
+  justify-content: center;
+}
+ 
+.gallery-grid img{
+ 
+ 
+  height: 300px; 
+ 
+  object-fit: contain;
+ 
+  background: rgba(0, 0, 0, 0.979);
+ 
+  cursor: pointer;
+ 
+  border-radius: 25px;
+ 
+  border: 2px solid rgb(255, 255, 255);
+ 
+  box-shadow:
+    0 0 20px rgba(2, 88, 21, 0.2),
+    0 0 40px rgba(58, 5, 138, 0.15);
+ 
+  transition: 0.35s;
+ 
+  padding: 10px;
+}
+ .index {
+
+ background-image: url("YamahaWR125kuva1.jpg");
+
+ background-size: cover;
+
+ background-position: center;
+ background-repeat: no-repeat;
+ background-attachment: fixed;
+ 
+}
+.btn {
+    background-color: red;
+    color: white;
+    padding: 12px 24px;
+    text-decoration: none;
+    border-radius: 8px;
+}
+.bike-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    background: rgb(0, 0, 0);
+    border-radius: 15px;
+    padding: 20px;
+    max-width: 900px;
+}
+.bike-card img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.bike-info {
+    flex: 1;
+    color: antiquewhite;
+}
